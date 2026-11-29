@@ -66,8 +66,18 @@ Sheet {
                         }
                     }
                     DetailCard {title:I18n.t('Persoonlijke notitie');Layout.fillWidth:true
-                        TextArea {id:noteText;objectName:'noteText';Layout.fillWidth:true;Layout.preferredHeight:Theme.fancy?150:100;wrapMode:TextEdit.Wrap;selectByMouse:true;Accessible.name:I18n.t('Task note');placeholderText:I18n.t('Voeg een notitie toe…');color:Theme.text;font.pixelSize:12*Theme.textScale
-                            background:Rectangle {radius:3;color:Theme.elevated;border.width:noteText.activeFocus?2:1;border.color:noteText.activeFocus?Theme.blue:Theme.separator}}
+                        TextArea {id:noteText;objectName:'noteText';Layout.fillWidth:true;Layout.preferredHeight:Theme.fancy?150:100;wrapMode:TextEdit.Wrap;selectByMouse:true;Accessible.name:I18n.t('Task note');placeholderText:I18n.t('Voeg een notitie toe…');placeholderTextColor:Theme.highContrast?Theme.text:Theme.secondary;color:Theme.text;font.pixelSize:12*Theme.textScale
+                            background:Surface {
+                                objectName:'noteEditorSurface'
+                                radius:Theme.fancy?12:3
+                                control:true
+                                sheen:!Theme.highContrast
+                                // Let the surrounding card's glass show through without another backdrop pass.
+                                backdrop:null
+                                color:Theme.fancy&&!Theme.highContrast?Theme.alpha(Theme.elevated,Theme.dark?.50:.30):Theme.elevated
+                                border.width:noteText.activeFocus?2:1
+                                border.color:noteText.activeFocus?Theme.blue:Theme.highContrast?Theme.text:Theme.fancy?Theme.rim:Theme.separator
+                            }}
                         Capsule {visible:!Theme.fancy;text:I18n.t('Bewaren en sluiten');primary:true;onClicked:notes.dismiss()}
                         Label {id:noteError;Layout.fillWidth:true;wrapMode:Text.Wrap;text:noteText.length+' / 5,000 · '+I18n.p('only on this device','alleen op dit apparaat');color:noteText.length>5000?Theme.red:Theme.secondary;font.pixelSize:10*Theme.textScale}
                     }

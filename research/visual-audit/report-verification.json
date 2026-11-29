@@ -1,0 +1,16 @@
+{
+  "reference_images": 35,
+  "unique_finding_ids": 162,
+  "current_native_images": 60,
+  "screenshot_pairs": 12,
+  "settings_ids": 10,
+  "application_edits": "Palette only: Theme.qml, Main.qml, setup_ui.py",
+  "proposals_implemented": false,
+  "local_evidence_links_checked": 168,
+  "broken_local_links": 0,
+  "choice_anchors_checked": 162,
+  "capture_manifests_qml_warnings": 0,
+  "actual_rendered_bar": "#A94732",
+  "html_native_preview": "Headless native browser failed in this environment; HTML parsed/link-checked; full Markdown provided",
+  "independent_report_consistency_review": "Passed; no implementation or coverage contradictions found"
+}

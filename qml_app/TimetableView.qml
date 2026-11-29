@@ -12,8 +12,8 @@ ColumnLayout {
     Timer {interval:60000;running:calendar.visible;repeat:true;onTriggered:calendar.currentTime=new Date()}
     property string query:''
     property int revision:0
-    onVisibleChanged:if(visible)query=app.searchText
-    Connections {target:app;function onSearchTextChanged(){if(calendar.visible)calendar.query=app.searchText}}
+    onVisibleChanged:if(visible)query=app.sectionQuery
+    Connections {target:app;function onSectionQueryChanged(){if(calendar.visible)calendar.query=app.sectionQuery}}
     Connections {target:app.production?backend:null;function onGroupsChanged(section){if(section<0||section===3)calendar.revision++}}
     readonly property var days: {let r=revision;return app.production?backend.groups(3,query,'All subjects'):[]}
     readonly property var baseDate: {
@@ -22,7 +22,13 @@ ColumnLayout {
         let d=new Date(chosen+'T12:00:00');d.setDate(d.getDate()-(d.getDay()+6)%7);return d
     }
     readonly property var dates: {let result=[];for(let i=0;i<dayCount;i++){let d=new Date(baseDate);d.setDate(d.getDate()+weekOffset*7+i);result.push(Qt.formatDate(d,'yyyy-MM-dd'))}return result}
-    readonly property var visibleDays: dates.map(date=>days.find(day=>day.date===date)||{date:date,items:[]})
+    readonly property var daysByDate: {
+        const byDate = new Map()
+        for (const day of days) byDate.set(day.date, day)
+        return byDate
+    }
+    readonly property var visibleDays: dates.map(date => daysByDate.get(date) || {date:date,items:[]})
+    readonly property var completedIds: tasks.completedIds
     readonly property var upcoming: {let result=[];for(let day of visibleDays)for(let lesson of day.items)for(let task of lesson.assignments||[])result.push({day:day.date,task:task,meta:lesson.meta,course:lesson.title});return result}
     function assignmentFlags(lesson){
         let seen={},rows=[]
@@ -60,8 +66,9 @@ ColumnLayout {
         finish()
         return rows
     }
-    readonly property int startHour: {let hour=0;for(let day of visibleDays)for(let event of events(day))hour=Math.min(hour,Math.floor(event.start/60));return hour}
-    readonly property int endHour: {let hour=24;for(let day of visibleDays)for(let event of events(day))hour=Math.max(hour,Math.ceil(event.end/60));return hour}
+    readonly property var emptyEvent:({lesson:{title:'',meta:'',extra:'',assignments:[]},start:0,end:0,lane:0,lanes:1})
+    readonly property int startHour: 0
+    readonly property int endHour: 24
     readonly property real hourHeight: 84*Theme.textScale
     property real scrollHourHeight:84
     onHourHeightChanged:{if(scrollHourHeight>0&&gridScroll&&gridScroll.contentItem)gridScroll.contentItem.contentY=gridScroll.contentItem.contentY*hourHeight/scrollHourHeight;scrollHourHeight=hourHeight}
@@ -90,8 +97,8 @@ ColumnLayout {
                 readonly property real rail:48*Theme.textScale
                 readonly property real dayWidth:(width-rail)/calendar.dayCount
                 Row {x:grid.rail;y:gridScroll.contentItem.contentY;z:6;height:42*Theme.textScale
-                    Repeater {model:calendar.dates
-                        Rectangle {required property string modelData;width:grid.dayWidth;height:parent.height;color:modelData===Qt.formatDate(new Date(),'yyyy-MM-dd')?Theme.calendarToday:Theme.elevated;border.color:Theme.separator
+                    Repeater {model:calendar.dayCount
+                        Rectangle {required property int index;readonly property string modelData:calendar.dates[index]||'';width:grid.dayWidth;height:parent.height;color:modelData===Qt.formatDate(new Date(),'yyyy-MM-dd')?Theme.calendarToday:Theme.elevated;border.color:Theme.separator
                             Label {anchors.centerIn:parent;text:I18n.locale.toString(new Date(parent.modelData+'T12:00:00'),'ddd d MMM');color:Theme.text;font.pixelSize:12*Theme.textScale;font.bold:true}
                         }
                     }
@@ -103,14 +110,17 @@ ColumnLayout {
                         Rectangle {x:grid.rail;y:parent.height/2;width:parent.width-x;height:1;color:Theme.gridLine}
                     }
                 }
-                Repeater {model:calendar.visibleDays
-                    Item {id:dayColumn;required property var modelData;required property int index;x:grid.rail+index*grid.dayWidth;y:42*Theme.textScale;width:grid.dayWidth;height:grid.height-y
+                Repeater {model:calendar.dayCount
+                    Item {id:dayColumn;required property int index;readonly property var modelData:calendar.visibleDays[index]||{date:'',items:[]};x:grid.rail+index*grid.dayWidth;y:42*Theme.textScale;width:grid.dayWidth;height:grid.height-y
                         Rectangle {width:1;height:parent.height;color:Theme.gridLine}
                         Rectangle {objectName:'currentTimeLine';visible:dayColumn.modelData.date===Qt.formatDate(calendar.currentTime,'yyyy-MM-dd');x:0;y:(calendar.currentTime.getHours()+calendar.currentTime.getMinutes()/60-calendar.startHour)*calendar.hourHeight;width:parent.width;height:2;color:Theme.red;z:4
                             Rectangle {x:-3;y:-2;width:6;height:6;radius:3;color:Theme.red}
                         }
-                        Repeater {model:calendar.events(dayColumn.modelData)
-                            Button {id:lesson;required property var modelData
+                        readonly property var lessons:calendar.events(modelData)
+                        Repeater {model:dayColumn.lessons.length
+                            Button {id:lesson;required property int index
+                                readonly property var modelData:dayColumn.lessons[index]||calendar.emptyEvent
+                                visible:index<dayColumn.lessons.length
                                 x:3+modelData.lane*(dayColumn.width-6)/modelData.lanes;y:(modelData.start-calendar.startHour*60)/60*calendar.hourHeight+2
                                 readonly property real laneWidth:(dayColumn.width-6)/modelData.lanes-2
                                 readonly property bool stackedFlag:flags.length>0 && laneWidth<110*Theme.textScale && height>=46*Theme.textScale
@@ -148,29 +158,44 @@ ColumnLayout {
                 }
             }
         }
-        Rectangle {visible:calendar.width>1050;Layout.preferredWidth:calendar.width*.22;Layout.maximumWidth:420*Theme.textScale;Layout.fillHeight:true;color:Theme.elevated;border.color:Theme.separator
-            ScrollView {id:upcomingScroll;anchors.fill:parent;anchors.margins:12;contentWidth:availableWidth;clip:true
-                ColumnLayout {width:upcomingScroll.availableWidth;spacing:10
+        Rectangle {id:upcomingPane;readonly property bool wide:calendar.width>1050;visible:wide;Layout.preferredWidth:calendar.width*.22;Layout.maximumWidth:420*Theme.textScale;Layout.fillHeight:true;color:Theme.elevated;border.color:Theme.separator
+            ListView {
+                id:upcomingList;objectName:'timetableUpcoming'
+                anchors.fill:parent;anchors.margins:12;clip:true;spacing:10
+                model:upcomingPane.wide&&!calendar.listMode?calendar.upcoming:[]
+                reuseItems:true
+                ScrollBar.vertical:ScrollBar {}
+                SmoothScroll {view:upcomingList}
+                header:ColumnLayout {width:upcomingList.width;spacing:10
                     Label {text:I18n.t('Eigen to-do’s');color:Theme.text;font.bold:true;font.pixelSize:13*Theme.textScale;Layout.fillWidth:true;wrapMode:Text.Wrap}
-                    Label {visible:calendar.upcoming.length===0;text:I18n.t('No assignments in this week. Lesson details and files remain available in the grid or lesson list.');color:Theme.secondary;Layout.fillWidth:true;wrapMode:Text.Wrap}
-                    Repeater {model:calendar.upcoming
-                        ColumnLayout {required property var modelData;required property int index;Layout.fillWidth:true;spacing:4
-                            Label {visible:parent.index===0||calendar.upcoming[parent.index-1].day!==parent.modelData.day;text:I18n.locale.toString(new Date(parent.modelData.day+'T12:00:00'),'dddd d MMMM');color:Theme.text;font.pixelSize:12*Theme.textScale;font.bold:true;Layout.topMargin:12}
-                            RowLayout {Layout.fillWidth:true;spacing:8
-                                Rectangle {implicitWidth:32;implicitHeight:32;color:Theme.lesson;radius:2
-                                    Label {anchors.centerIn:parent;text:(parent.parent.parent.modelData.task.kind||'T').slice(0,2).toUpperCase();color:Theme.teal;font.bold:true;font.pixelSize:11}
-                                }
-                                ColumnLayout {Layout.fillWidth:true;spacing:2
-                                    Label {text:parent.parent.parent.modelData.task.title;textFormat:Text.PlainText;color:Theme.text;Layout.fillWidth:true;wrapMode:Text.Wrap;font.pixelSize:12*Theme.textScale}
-                                    Label {text:parent.parent.parent.modelData.meta+' · '+parent.parent.parent.modelData.course;textFormat:Text.PlainText;color:Theme.secondary;font.pixelSize:10*Theme.textScale;Layout.fillWidth:true;elide:Text.ElideRight}
-                                    TapHandler {enabled:parent.parent.parent.modelData.task.editable;onTapped:{let task=parent.parent.parent.modelData.task;calendar.app.showTask(task.id,task.title,tasks.taskNote(task.id))}}
-                                }
-                                TaskCheck {markSize:15;implicitWidth:20;implicitHeight:24;checked:tasks.completedIds.indexOf(parent.parent.modelData.task.id)>=0;enabled:parent.parent.modelData.task.editable;Accessible.name:I18n.t('Voltooien ')+parent.parent.modelData.task.title;onClicked:{let task=parent.parent.modelData.task;if(tasks.change(task.id,'done',checked))calendar.app.notify(checked?I18n.t('Task completed'):I18n.t('Task restored'));else checked=Qt.binding(function(){return tasks.completedIds.indexOf(task.id)>=0})}}
+                    Label {visible:upcomingList.count===0;text:I18n.t('No assignments in this week. Lesson details and files remain available in the grid or lesson list.');color:Theme.secondary;Layout.fillWidth:true;wrapMode:Text.Wrap}
+                }
+                delegate:ColumnLayout {
+                    id:assignmentRow
+                    required property var modelData
+                    required property int index
+                    readonly property var task:modelData.task
+                    readonly property var previous:calendar.upcoming[index-1]
+                    width:upcomingList.width;spacing:4
+                    Label {visible:!assignmentRow.previous||assignmentRow.previous.day!==assignmentRow.modelData.day;text:I18n.locale.toString(new Date(assignmentRow.modelData.day+'T12:00:00'),'dddd d MMMM');color:Theme.text;font.pixelSize:12*Theme.textScale;font.bold:true;Layout.topMargin:12}
+                    RowLayout {Layout.fillWidth:true;spacing:8
+                        Rectangle {implicitWidth:32;implicitHeight:32;color:Theme.lesson;radius:2
+                            Label {anchors.centerIn:parent;text:(assignmentRow.task.kind||'T').slice(0,2).toUpperCase();color:Theme.teal;font.bold:true;font.pixelSize:11}
+                        }
+                        ColumnLayout {Layout.fillWidth:true;spacing:2
+                            Label {text:assignmentRow.task.title;textFormat:Text.PlainText;color:Theme.text;Layout.fillWidth:true;wrapMode:Text.Wrap;font.pixelSize:12*Theme.textScale}
+                            Label {text:assignmentRow.modelData.meta+' · '+assignmentRow.modelData.course;textFormat:Text.PlainText;color:Theme.secondary;font.pixelSize:10*Theme.textScale;Layout.fillWidth:true;elide:Text.ElideRight}
+                            TapHandler {enabled:assignmentRow.task.editable;onTapped:{let task=assignmentRow.task;calendar.app.showTask(task.id,task.title,tasks.taskNote(task.id))}}
+                        }
+                        TaskCheck {markSize:15;implicitWidth:20;implicitHeight:24;checked:calendar.completedIds.indexOf(assignmentRow.task.id)>=0;enabled:assignmentRow.task.editable;Accessible.name:I18n.t('Voltooien ')+assignmentRow.task.title
+                            onClicked:{
+                                if(tasks.change(assignmentRow.task.id,'done',checked))calendar.app.notify(checked?I18n.t('Task completed'):I18n.t('Task restored'))
+                                else checked=Qt.binding(function(){return calendar.completedIds.indexOf(assignmentRow.task.id)>=0})
                             }
                         }
                     }
-                    Label {text:I18n.t('Lessen zonder uur blijven beschikbaar in de lessenlijst.');color:Theme.secondary;Layout.fillWidth:true;wrapMode:Text.Wrap;font.pixelSize:12*Theme.textScale}
                 }
+                footer:Label {width:upcomingList.width;text:I18n.t('Lessen zonder uur blijven beschikbaar in de lessenlijst.');color:Theme.secondary;wrapMode:Text.Wrap;font.pixelSize:12*Theme.textScale}
             }
         }
     }

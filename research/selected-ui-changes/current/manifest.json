@@ -1,0 +1,164 @@
+{
+  "safety": "Dense synthetic fixture; jobs denied; external launches mocked",
+  "fixture_counts": {
+    "tasks": 25,
+    "lessons": 27,
+    "messages": 16,
+    "results": 12,
+    "notes": 6,
+    "absences": 12
+  },
+  "captures": [
+    {
+      "name": "todo-populated",
+      "width": 1920,
+      "height": 1080,
+      "logical_width": 1920,
+      "logical_height": 1080,
+      "dpr": 1.0,
+      "separate_window": false
+    },
+    {
+      "name": "planner-populated",
+      "width": 1920,
+      "height": 1080,
+      "logical_width": 1920,
+      "logical_height": 1080,
+      "dpr": 1.0,
+      "separate_window": false
+    },
+    {
+      "name": "results-populated",
+      "width": 1920,
+      "height": 1080,
+      "logical_width": 1920,
+      "logical_height": 1080,
+      "dpr": 1.0,
+      "separate_window": false
+    },
+    {
+      "name": "lvs-populated",
+      "width": 1920,
+      "height": 1080,
+      "logical_width": 1920,
+      "logical_height": 1080,
+      "dpr": 1.0,
+      "separate_window": false
+    },
+    {
+      "name": "messages-populated",
+      "width": 1920,
+      "height": 1080,
+      "logical_width": 1920,
+      "logical_height": 1080,
+      "dpr": 1.0,
+      "separate_window": false
+    },
+    {
+      "name": "message-selected",
+      "width": 1920,
+      "height": 1080,
+      "logical_width": 1920,
+      "logical_height": 1080,
+      "dpr": 1.0,
+      "separate_window": false
+    },
+    {
+      "name": "task-details",
+      "width": 1920,
+      "height": 1080,
+      "logical_width": 1920,
+      "logical_height": 1080,
+      "dpr": 1.0,
+      "separate_window": false
+    },
+    {
+      "name": "lvs-absences",
+      "width": 1920,
+      "height": 1080,
+      "logical_width": 1920,
+      "logical_height": 1080,
+      "dpr": 1.0,
+      "separate_window": false
+    },
+    {
+      "name": "results-period-filter",
+      "width": 1920,
+      "height": 1080,
+      "logical_width": 1920,
+      "logical_height": 1080,
+      "dpr": 1.0,
+      "separate_window": false
+    },
+    {
+      "name": "reports",
+      "width": 1920,
+      "height": 1080,
+      "logical_width": 1920,
+      "logical_height": 1080,
+      "dpr": 1.0,
+      "separate_window": false
+    },
+    {
+      "name": "settings",
+      "width": 1920,
+      "height": 1080,
+      "logical_width": 1920,
+      "logical_height": 1080,
+      "dpr": 1.0,
+      "separate_window": false
+    },
+    {
+      "name": "composer",
+      "width": 1000,
+      "height": 1000,
+      "logical_width": 1000,
+      "logical_height": 1000,
+      "dpr": 1.0,
+      "separate_window": true
+    },
+    {
+      "name": "composer-schedule",
+      "width": 1000,
+      "height": 1000,
+      "logical_width": 1000,
+      "logical_height": 1000,
+      "dpr": 1.0,
+      "separate_window": true
+    },
+    {
+      "name": "composer-recipient-picker",
+      "width": 1000,
+      "height": 1000,
+      "logical_width": 1000,
+      "logical_height": 1000,
+      "dpr": 1.0,
+      "separate_window": true
+    },
+    {
+      "name": "composer-compact",
+      "width": 700,
+      "height": 580,
+      "logical_width": 700,
+      "logical_height": 580,
+      "dpr": 1.0,
+      "separate_window": true
+    },
+    {
+      "name": "composer-compact-editor",
+      "width": 700,
+      "height": 580,
+      "logical_width": 700,
+      "logical_height": 580,
+      "dpr": 1.0,
+      "separate_window": true
+    }
+  ],
+  "composer_toolbar_bold_save_reopen": true,
+  "composer_native_recipient_pick": true,
+  "compact_focus_before": true,
+  "compact_focus_after": true,
+  "composer_compact_editor_focus": true,
+  "blocked_jobs": [],
+  "qml_warnings": []
+}

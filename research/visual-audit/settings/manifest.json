@@ -1,0 +1,387 @@
+{
+  "contexts": [
+    {
+      "context": "smartschool-light-normal",
+      "captures": [
+        {
+          "path": "C:\\Users\\ferdi\\OneDrive\\Documents\\ChatGPT\\smarter smartschool planner\\research\\visual-audit\\settings\\smartschool-light-normal-top.png",
+          "name": "smartschool-light-normal",
+          "scrollY": -0.0,
+          "viewport": 800.0,
+          "contentHeight": 898.0,
+          "panelWidth": 760.0,
+          "panelHeight": 860.0,
+          "checker": {
+            "mode": "local",
+            "geminiAvailable": false
+          }
+        },
+        {
+          "path": "C:\\Users\\ferdi\\OneDrive\\Documents\\ChatGPT\\smarter smartschool planner\\research\\visual-audit\\settings\\smartschool-light-normal-bottom.png",
+          "name": "smartschool-light-normal",
+          "scrollY": 98.0,
+          "viewport": 800.0,
+          "contentHeight": 898.0,
+          "panelWidth": 760.0,
+          "panelHeight": 860.0,
+          "checker": {
+            "mode": "local",
+            "geminiAvailable": false
+          }
+        }
+      ]
+    },
+    {
+      "context": "smartschool-dark-compact135",
+      "captures": [
+        {
+          "path": "C:\\Users\\ferdi\\OneDrive\\Documents\\ChatGPT\\smarter smartschool planner\\research\\visual-audit\\settings\\smartschool-dark-compact135-top.png",
+          "name": "smartschool-dark-compact135",
+          "scrollY": 0.0,
+          "viewport": 451.0,
+          "contentHeight": 1139.0,
+          "panelWidth": 732.0,
+          "panelHeight": 516.0,
+          "checker": {
+            "mode": "local",
+            "geminiAvailable": false
+          }
+        },
+        {
+          "path": "C:\\Users\\ferdi\\OneDrive\\Documents\\ChatGPT\\smarter smartschool planner\\research\\visual-audit\\settings\\smartschool-dark-compact135-middle1.png",
+          "name": "smartschool-dark-compact135",
+          "scrollY": 229.0,
+          "viewport": 451.0,
+          "contentHeight": 1139.0,
+          "panelWidth": 732.0,
+          "panelHeight": 516.0,
+          "checker": {
+            "mode": "local",
+            "geminiAvailable": false
+          }
+        },
+        {
+          "path": "C:\\Users\\ferdi\\OneDrive\\Documents\\ChatGPT\\smarter smartschool planner\\research\\visual-audit\\settings\\smartschool-dark-compact135-middle2.png",
+          "name": "smartschool-dark-compact135",
+          "scrollY": 459.0,
+          "viewport": 451.0,
+          "contentHeight": 1139.0,
+          "panelWidth": 732.0,
+          "panelHeight": 516.0,
+          "checker": {
+            "mode": "local",
+            "geminiAvailable": false
+          }
+        },
+        {
+          "path": "C:\\Users\\ferdi\\OneDrive\\Documents\\ChatGPT\\smarter smartschool planner\\research\\visual-audit\\settings\\smartschool-dark-compact135-bottom.png",
+          "name": "smartschool-dark-compact135",
+          "scrollY": 688.0,
+          "viewport": 451.0,
+          "contentHeight": 1139.0,
+          "panelWidth": 732.0,
+          "panelHeight": 516.0,
+          "checker": {
+            "mode": "local",
+            "geminiAvailable": false
+          }
+        }
+      ]
+    },
+    {
+      "context": "glass-dark-normal",
+      "captures": [
+        {
+          "path": "C:\\Users\\ferdi\\OneDrive\\Documents\\ChatGPT\\smarter smartschool planner\\research\\visual-audit\\settings\\glass-dark-normal-top.png",
+          "name": "glass-dark-normal",
+          "scrollY": 0.0,
+          "viewport": 780.0,
+          "contentHeight": 1659.0,
+          "panelWidth": 560.0,
+          "panelHeight": 860.0,
+          "checker": {
+            "mode": "local",
+            "geminiAvailable": false
+          }
+        },
+        {
+          "path": "C:\\Users\\ferdi\\OneDrive\\Documents\\ChatGPT\\smarter smartschool planner\\research\\visual-audit\\settings\\glass-dark-normal-middle1.png",
+          "name": "glass-dark-normal",
+          "scrollY": 440.0,
+          "viewport": 780.0,
+          "contentHeight": 1659.0,
+          "panelWidth": 560.0,
+          "panelHeight": 860.0,
+          "checker": {
+            "mode": "local",
+            "geminiAvailable": false
+          }
+        },
+        {
+          "path": "C:\\Users\\ferdi\\OneDrive\\Documents\\ChatGPT\\smarter smartschool planner\\research\\visual-audit\\settings\\glass-dark-normal-bottom.png",
+          "name": "glass-dark-normal",
+          "scrollY": 879.0,
+          "viewport": 780.0,
+          "contentHeight": 1659.0,
+          "panelWidth": 560.0,
+          "panelHeight": 860.0,
+          "checker": {
+            "mode": "local",
+            "geminiAvailable": false
+          }
+        }
+      ]
+    },
+    {
+      "context": "glass-light-compact135",
+      "captures": [
+        {
+          "path": "C:\\Users\\ferdi\\OneDrive\\Documents\\ChatGPT\\smarter smartschool planner\\research\\visual-audit\\settings\\glass-light-compact135-top.png",
+          "name": "glass-light-compact135",
+          "scrollY": 0.0,
+          "viewport": 429.0,
+          "contentHeight": 1822.0,
+          "panelWidth": 732.0,
+          "panelHeight": 516.0,
+          "checker": {
+            "mode": "local",
+            "geminiAvailable": false
+          }
+        },
+        {
+          "path": "C:\\Users\\ferdi\\OneDrive\\Documents\\ChatGPT\\smarter smartschool planner\\research\\visual-audit\\settings\\glass-light-compact135-middle1.png",
+          "name": "glass-light-compact135",
+          "scrollY": 279.0,
+          "viewport": 429.0,
+          "contentHeight": 1822.0,
+          "panelWidth": 732.0,
+          "panelHeight": 516.0,
+          "checker": {
+            "mode": "local",
+            "geminiAvailable": false
+          }
+        },
+        {
+          "path": "C:\\Users\\ferdi\\OneDrive\\Documents\\ChatGPT\\smarter smartschool planner\\research\\visual-audit\\settings\\glass-light-compact135-middle2.png",
+          "name": "glass-light-compact135",
+          "scrollY": 557.0,
+          "viewport": 429.0,
+          "contentHeight": 1822.0,
+          "panelWidth": 732.0,
+          "panelHeight": 516.0,
+          "checker": {
+            "mode": "local",
+            "geminiAvailable": false
+          }
+        },
+        {
+          "path": "C:\\Users\\ferdi\\OneDrive\\Documents\\ChatGPT\\smarter smartschool planner\\research\\visual-audit\\settings\\glass-light-compact135-middle3.png",
+          "name": "glass-light-compact135",
+          "scrollY": 836.0,
+          "viewport": 429.0,
+          "contentHeight": 1822.0,
+          "panelWidth": 732.0,
+          "panelHeight": 516.0,
+          "checker": {
+            "mode": "local",
+            "geminiAvailable": false
+          }
+        },
+        {
+          "path": "C:\\Users\\ferdi\\OneDrive\\Documents\\ChatGPT\\smarter smartschool planner\\research\\visual-audit\\settings\\glass-light-compact135-middle4.png",
+          "name": "glass-light-compact135",
+          "scrollY": 1114.0,
+          "viewport": 429.0,
+          "contentHeight": 1822.0,
+          "panelWidth": 732.0,
+          "panelHeight": 516.0,
+          "checker": {
+            "mode": "local",
+            "geminiAvailable": false
+          }
+        },
+        {
+          "path": "C:\\Users\\ferdi\\OneDrive\\Documents\\ChatGPT\\smarter smartschool planner\\research\\visual-audit\\settings\\glass-light-compact135-bottom.png",
+          "name": "glass-light-compact135",
+          "scrollY": 1393.0,
+          "viewport": 429.0,
+          "contentHeight": 1822.0,
+          "panelWidth": 732.0,
+          "panelHeight": 516.0,
+          "checker": {
+            "mode": "local",
+            "geminiAvailable": false
+          }
+        }
+      ]
+    }
+  ],
+  "interactions": [
+    {
+      "action": "reduced-motion-pointer-down",
+      "down": true,
+      "before": false,
+      "path": "C:\\Users\\ferdi\\OneDrive\\Documents\\ChatGPT\\smarter smartschool planner\\research\\visual-audit\\settings\\interaction-motion-down.png"
+    },
+    {
+      "action": "reduced-motion-release",
+      "checked": true,
+      "path": "C:\\Users\\ferdi\\OneDrive\\Documents\\ChatGPT\\smarter smartschool planner\\research\\visual-audit\\settings\\interaction-motion-on.png"
+    },
+    {
+      "action": "ai-current-state",
+      "enabled": false,
+      "checked": false,
+      "state": {
+        "mode": "local",
+        "geminiAvailable": false
+      }
+    },
+    {
+      "action": "keyboard-tabs23",
+      "steps": [
+        {
+          "step": 0,
+          "name": "",
+          "type": "Button_QMLTYPE_35_QML_46",
+          "scrollY": 0.0
+        },
+        {
+          "step": 1,
+          "name": "",
+          "type": "Button_QMLTYPE_35_QML_46",
+          "scrollY": 0.0
+        },
+        {
+          "step": 2,
+          "name": "",
+          "type": "Button_QMLTYPE_35_QML_46",
+          "scrollY": 0.0
+        },
+        {
+          "step": 3,
+          "name": "",
+          "type": "Button_QMLTYPE_35_QML_46",
+          "scrollY": 0.0
+        },
+        {
+          "step": 4,
+          "name": "",
+          "type": "Button_QMLTYPE_35_QML_46",
+          "scrollY": 0.0
+        },
+        {
+          "step": 5,
+          "name": "",
+          "type": "Button_QMLTYPE_35_QML_46",
+          "scrollY": 0.0
+        },
+        {
+          "step": 6,
+          "name": "",
+          "type": "Button_QMLTYPE_35_QML_46",
+          "scrollY": 55.0
+        },
+        {
+          "step": 7,
+          "name": "",
+          "type": "Button_QMLTYPE_35_QML_46",
+          "scrollY": 55.0
+        },
+        {
+          "step": 8,
+          "name": "",
+          "type": "Button_QMLTYPE_35_QML_46",
+          "scrollY": 55.0
+        },
+        {
+          "step": 9,
+          "name": "glassSlider",
+          "type": "GlassSlider_QMLTYPE_14",
+          "scrollY": 157.0
+        },
+        {
+          "step": 10,
+          "name": "distortionSlider",
+          "type": "GlassSlider_QMLTYPE_14",
+          "scrollY": 293.0
+        },
+        {
+          "step": 11,
+          "name": "backgroundPicker",
+          "type": "GlassComboBox_QMLTYPE_18",
+          "scrollY": 425.0
+        },
+        {
+          "step": 12,
+          "name": "",
+          "type": "Button_QMLTYPE_35_QML_46",
+          "scrollY": 515.0
+        },
+        {
+          "step": 13,
+          "name": "",
+          "type": "Button_QMLTYPE_35_QML_46",
+          "scrollY": 515.0
+        },
+        {
+          "step": 14,
+          "name": "",
+          "type": "Button_QMLTYPE_35_QML_46",
+          "scrollY": 515.0
+        },
+        {
+          "step": 15,
+          "name": "",
+          "type": "Button_QMLTYPE_35_QML_46",
+          "scrollY": 515.0
+        },
+        {
+          "step": 16,
+          "name": "",
+          "type": "GlassSwitch_QMLTYPE_48_QML_54",
+          "scrollY": 700.0
+        },
+        {
+          "step": 17,
+          "name": "",
+          "type": "GlassSwitch_QMLTYPE_48_QML_54",
+          "scrollY": 773.0
+        },
+        {
+          "step": 18,
+          "name": "",
+          "type": "GlassSwitch_QMLTYPE_48_QML_54",
+          "scrollY": 846.0
+        },
+        {
+          "step": 19,
+          "name": "offlineFilesButton",
+          "type": "Capsule_QMLTYPE_34",
+          "scrollY": 1171.0
+        },
+        {
+          "step": 20,
+          "name": "",
+          "type": "Capsule_QMLTYPE_34",
+          "scrollY": 1251.0
+        },
+        {
+          "step": 21,
+          "name": "",
+          "type": "Capsule_QMLTYPE_34",
+          "scrollY": 1297.0
+        },
+        {
+          "step": 22,
+          "name": "",
+          "type": "Capsule_QMLTYPE_34",
+          "scrollY": 1297.0
+        }
+      ],
+      "path": "C:\\Users\\ferdi\\OneDrive\\Documents\\ChatGPT\\smarter smartschool planner\\research\\visual-audit\\settings\\interaction-keyboard-tab23.png"
+    }
+  ],
+  "warnings": [],
+  "notes": "Synthetic account. Live preference saving disabled. No account actions or service jobs."
+}

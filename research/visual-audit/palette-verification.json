@@ -1,0 +1,56 @@
+[
+  {
+    "role": "Top bar",
+    "before": "#A94F22",
+    "after": "#A94732",
+    "against": "#FFFFFF",
+    "contrast": 5.78,
+    "hue_before": 20.0,
+    "hue_after": 10.6
+  },
+  {
+    "role": "Primary light",
+    "before": "#B75D28",
+    "after": "#B7503D",
+    "against": "#FFFFFF",
+    "contrast": 4.97,
+    "hue_before": 22.2,
+    "hue_after": 9.3
+  },
+  {
+    "role": "Secondary light",
+    "before": "#A85A00",
+    "after": "#A34632",
+    "against": "#FFFFFF",
+    "contrast": 6.04,
+    "hue_before": 32.1,
+    "hue_after": 10.6
+  },
+  {
+    "role": "Primary dark",
+    "before": "#F3AB7F",
+    "after": "#F2A48D",
+    "against": "#282B2E",
+    "contrast": 7.1,
+    "hue_before": 22.8,
+    "hue_after": 13.7
+  },
+  {
+    "role": "Secondary dark",
+    "before": "#E2B66D",
+    "after": "#E3A58B",
+    "against": "#282B2E",
+    "contrast": 6.79,
+    "hue_before": 37.4,
+    "hue_after": 17.7
+  },
+  {
+    "role": "Avatar ink",
+    "before": "#713519",
+    "after": "#713326",
+    "against": "#F0D6CF",
+    "contrast": 6.91,
+    "hue_before": 19.1,
+    "hue_after": 10.4
+  }
+]

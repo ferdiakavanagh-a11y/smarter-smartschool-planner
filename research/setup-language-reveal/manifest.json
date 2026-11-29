@@ -1,0 +1,106 @@
+[
+  {
+    "name": "fancy-light-en",
+    "size": [
+      842,
+      656
+    ],
+    "language": "en",
+    "masked_on_open": 3,
+    "independent_reveals": 3,
+    "keyboard_return_space": true,
+    "remask_on_blur": true,
+    "credential_saves": 0
+  },
+  {
+    "name": "fancy-light-nl",
+    "size": [
+      916,
+      656
+    ],
+    "language": "nl",
+    "masked_on_open": 3,
+    "independent_reveals": 3,
+    "keyboard_return_space": true,
+    "remask_on_blur": true,
+    "credential_saves": 0
+  },
+  {
+    "name": "fancy-dark-en",
+    "size": [
+      842,
+      656
+    ],
+    "language": "en",
+    "masked_on_open": 3,
+    "independent_reveals": 3,
+    "keyboard_return_space": true,
+    "remask_on_blur": true,
+    "credential_saves": 0
+  },
+  {
+    "name": "fancy-dark-nl",
+    "size": [
+      916,
+      656
+    ],
+    "language": "nl",
+    "masked_on_open": 3,
+    "independent_reveals": 3,
+    "keyboard_return_space": true,
+    "remask_on_blur": true,
+    "credential_saves": 0
+  },
+  {
+    "name": "performance-light-en",
+    "size": [
+      842,
+      656
+    ],
+    "language": "en",
+    "masked_on_open": 3,
+    "independent_reveals": 3,
+    "keyboard_return_space": true,
+    "remask_on_blur": true,
+    "credential_saves": 0
+  },
+  {
+    "name": "performance-light-nl",
+    "size": [
+      916,
+      656
+    ],
+    "language": "nl",
+    "masked_on_open": 3,
+    "independent_reveals": 3,
+    "keyboard_return_space": true,
+    "remask_on_blur": true,
+    "credential_saves": 0
+  },
+  {
+    "name": "performance-dark-en",
+    "size": [
+      842,
+      656
+    ],
+    "language": "en",
+    "masked_on_open": 3,
+    "independent_reveals": 3,
+    "keyboard_return_space": true,
+    "remask_on_blur": true,
+    "credential_saves": 0
+  },
+  {
+    "name": "performance-dark-nl",
+    "size": [
+      916,
+      656
+    ],
+    "language": "nl",
+    "masked_on_open": 3,
+    "independent_reveals": 3,
+    "keyboard_return_space": true,
+    "remask_on_blur": true,
+    "credential_saves": 0
+  }
+]

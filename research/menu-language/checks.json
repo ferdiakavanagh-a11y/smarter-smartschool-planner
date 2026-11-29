@@ -1,0 +1,160 @@
+{
+  "safety": "Synthetic account/data; service jobs denied; external launches mocked",
+  "captures": [
+    {
+      "name": "latest-smartschool-en-planner",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "latest-smartschool-en-settings",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "latest-smartschool-nl-planner",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "latest-smartschool-nl-settings",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "latest-glass-en-planner",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "latest-glass-en-settings",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "latest-glass-nl-planner",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "latest-glass-nl-settings",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    }
+  ],
+  "checks": [
+    {
+      "check": "latest-smartschool-en all window controls visible",
+      "passed": true
+    },
+    {
+      "check": "latest-smartschool-en top actions avoid window controls",
+      "passed": true
+    },
+    {
+      "check": "latest-smartschool-en scheme enum correct ['Auto', 'Light', 'Dark']",
+      "passed": true
+    },
+    {
+      "check": "latest-smartschool-nl all window controls visible",
+      "passed": true
+    },
+    {
+      "check": "latest-smartschool-nl top actions avoid window controls",
+      "passed": true
+    },
+    {
+      "check": "latest-smartschool-nl scheme enum correct ['Automatisch', 'Licht', 'Donker']",
+      "passed": true
+    },
+    {
+      "check": "latest-glass-en all window controls visible",
+      "passed": true
+    },
+    {
+      "check": "latest-glass-en scheme enum correct ['Auto', 'Light', 'Dark']",
+      "passed": true
+    },
+    {
+      "check": "latest-glass-nl all window controls visible",
+      "passed": true
+    },
+    {
+      "check": "latest-glass-nl scheme enum correct ['Automatisch', 'Licht', 'Donker']",
+      "passed": true
+    },
+    {
+      "check": "replacement action hook retained; viewer excluded from this test",
+      "passed": true
+    },
+    {
+      "check": "global settings opens",
+      "passed": true
+    },
+    {
+      "check": "global search opens",
+      "passed": true
+    },
+    {
+      "check": "global sync routes 0 to sync",
+      "passed": true
+    },
+    {
+      "check": "global sync routes 6 to feature:messages",
+      "passed": true
+    },
+    {
+      "check": "language picker persists Dutch",
+      "passed": true
+    },
+    {
+      "check": "rendering change preserves chosen language",
+      "passed": true
+    },
+    {
+      "check": "fresh QML engine loads",
+      "passed": true
+    },
+    {
+      "check": "fresh QML engine restores chosen Dutch",
+      "passed": true
+    },
+    {
+      "check": "no QML warnings",
+      "passed": true
+    }
+  ],
+  "qml_warnings": []
+}

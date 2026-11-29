@@ -34,7 +34,7 @@ ListView {
         else positionViewAtBeginning()
     }
     function requestTop(){topResetPending=true;app.headerCollapsed=false;scrollMotion.stop();cancelFlick()}
-    onVisibleChanged:if(visible&&view.section>=2){query=app.searchText;requestTop()}
+    onVisibleChanged:if(visible&&view.section>=2){query=app.sectionQuery;requestTop()}
     function flatten(groups){
         let rows=[]
         for(let group of groups)for(let i=0;i<group.items.length;i++)
@@ -76,7 +76,7 @@ ListView {
     ScrollBar.vertical:ScrollBar{id:scrollBar;parent:view.parent;visible:view.visible;x:view.x+view.width-width-16;y:view.y;height:view.height}
     SmoothScroll {id:scrollMotion; view:view }
     Connections {target:app
-        function onSearchTextChanged(){if(view.visible){view.query=app.searchText;view.requestTop()}}
+        function onSectionQueryChanged(){if(view.visible){view.query=app.sectionQuery;view.requestTop()}}
         function onAfterAnimating(){if(view.topResetPending&&view.visible&&view.height>0){app.settleHeader();view.resetTop();view.topResetPending=false}}
     }
     Connections {target:app.production?backend:null
@@ -187,5 +187,5 @@ ListView {
         }
         Item {width:1;height:entry.modelData.last?12:0}
     }
-    Label {textFormat:Text.PlainText;visible:view.count===0;anchors.centerIn:parent;text:app.searchText?I18n.t('No matching items'):I18n.t('Nothing available yet');color:Theme.secondary;font.pixelSize:22}
+    Label {textFormat:Text.PlainText;visible:view.count===0;anchors.centerIn:parent;text:view.query?I18n.t('No matching items'):I18n.t('Nothing available yet');color:Theme.secondary;font.pixelSize:22}
 }

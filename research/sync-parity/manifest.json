@@ -1,0 +1,110 @@
+{
+  "safety": "Isolated QtQuick scene; no account/backend/network",
+  "captures": [
+    {
+      "name": "glass-light-1",
+      "size": [
+        1375,
+        1000
+      ],
+      "panel": [
+        460.0,
+        303.0,
+        28.0
+      ]
+    },
+    {
+      "name": "smartschool-light-1",
+      "size": [
+        1375,
+        1000
+      ],
+      "panel": [
+        460.0,
+        303.0,
+        28.0
+      ]
+    },
+    {
+      "name": "glass-dark-1",
+      "size": [
+        1375,
+        1000
+      ],
+      "panel": [
+        460.0,
+        303.0,
+        28.0
+      ]
+    },
+    {
+      "name": "smartschool-dark-1",
+      "size": [
+        1375,
+        1000
+      ],
+      "panel": [
+        460.0,
+        303.0,
+        28.0
+      ]
+    },
+    {
+      "name": "glass-light-1.35",
+      "size": [
+        950,
+        750
+      ],
+      "panel": [
+        621.0,
+        320.0,
+        28.0
+      ]
+    },
+    {
+      "name": "smartschool-light-1.35",
+      "size": [
+        950,
+        750
+      ],
+      "panel": [
+        621.0,
+        320.0,
+        28.0
+      ]
+    },
+    {
+      "name": "glass-dark-1.35",
+      "size": [
+        950,
+        750
+      ],
+      "panel": [
+        621.0,
+        320.0,
+        28.0
+      ]
+    },
+    {
+      "name": "smartschool-dark-1.35",
+      "size": [
+        950,
+        750
+      ],
+      "panel": [
+        621.0,
+        320.0,
+        28.0
+      ]
+    }
+  ],
+  "checks": [
+    "identical panel/content geometry in both modes",
+    "orbit2400/glyph1800/indeterminate1600 timing parity",
+    "opaque Smartschool surfaces",
+    "active/render-hidden/reduced-motion gates",
+    "NoAutoClose and focus restoration",
+    "compact overflow keyboard scroll"
+  ],
+  "qml_warnings": []
+}

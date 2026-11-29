@@ -1,0 +1,59 @@
+{
+  "safety": "Dense synthetic fixture; jobs denied; external launches mocked",
+  "fixture_counts": {
+    "tasks": 25,
+    "lessons": 27,
+    "messages": 16,
+    "results": 12,
+    "notes": 6,
+    "absences": 12
+  },
+  "captures": [
+    {
+      "name": "results-desktop",
+      "width": 1920,
+      "height": 1080,
+      "logical_width": 1920,
+      "logical_height": 1080,
+      "dpr": 1.0,
+      "separate_window": false
+    },
+    {
+      "name": "results-periods",
+      "width": 1920,
+      "height": 1080,
+      "logical_width": 1920,
+      "logical_height": 1080,
+      "dpr": 1.0,
+      "separate_window": false
+    },
+    {
+      "name": "sync-smartschool",
+      "width": 1920,
+      "height": 1080,
+      "logical_width": 1920,
+      "logical_height": 1080,
+      "dpr": 1.0,
+      "separate_window": false
+    },
+    {
+      "name": "sync-glass",
+      "width": 1920,
+      "height": 1080,
+      "logical_width": 1920,
+      "logical_height": 1080,
+      "dpr": 1.0,
+      "separate_window": false
+    },
+    {
+      "name": "results-compact135",
+      "width": 760,
+      "height": 600,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.0,
+      "separate_window": false
+    }
+  ],
+  "qml_warnings": []
+}

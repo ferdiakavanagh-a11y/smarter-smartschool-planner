@@ -1,0 +1,33 @@
+{
+  "safety": "Dense synthetic fixture; jobs denied; external launches mocked",
+  "fixture_counts": {
+    "tasks": 25,
+    "lessons": 27,
+    "messages": 16,
+    "results": 12,
+    "notes": 6,
+    "absences": 12
+  },
+  "captures": [
+    {
+      "name": "message-selected",
+      "width": 1280,
+      "height": 720,
+      "logical_width": 1280,
+      "logical_height": 720,
+      "dpr": 1.0,
+      "separate_window": false
+    },
+    {
+      "name": "results-period-filter",
+      "width": 1280,
+      "height": 720,
+      "logical_width": 1280,
+      "logical_height": 720,
+      "dpr": 1.0,
+      "separate_window": false
+    }
+  ],
+  "blocked_jobs": [],
+  "qml_warnings": []
+}

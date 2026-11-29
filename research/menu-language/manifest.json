@@ -1,0 +1,2296 @@
+{
+  "safety": "Synthetic account/data; service jobs denied; external launches mocked",
+  "captures": [
+    {
+      "name": "smartschool-en-1-minimum-todo",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "smartschool-en-1-minimum-planner",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "smartschool-en-1-minimum-grades",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "smartschool-en-1-minimum-lvs",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "smartschool-en-1-minimum-messages",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "smartschool-en-1-minimum-settings",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "composer-smartschool-en-1-minimum",
+      "width": 875,
+      "height": 725,
+      "logical_width": 700,
+      "logical_height": 580,
+      "dpr": 1.25,
+      "separate_window": true
+    },
+    {
+      "name": "smartschool-en-1-maximized-todo",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "smartschool-en-1-maximized-planner",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "smartschool-en-1-maximized-grades",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "smartschool-en-1-maximized-lvs",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "smartschool-en-1-maximized-messages",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "smartschool-en-1-maximized-settings",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "composer-smartschool-en-1-maximized",
+      "width": 1055,
+      "height": 1055,
+      "logical_width": 844,
+      "logical_height": 844,
+      "dpr": 1.25,
+      "separate_window": true
+    },
+    {
+      "name": "smartschool-en-1.35-minimum-todo",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "smartschool-en-1.35-minimum-planner",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "smartschool-en-1.35-minimum-grades",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "smartschool-en-1.35-minimum-lvs",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "smartschool-en-1.35-minimum-messages",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "smartschool-en-1.35-minimum-settings",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "composer-smartschool-en-1.35-minimum",
+      "width": 875,
+      "height": 725,
+      "logical_width": 700,
+      "logical_height": 580,
+      "dpr": 1.25,
+      "separate_window": true
+    },
+    {
+      "name": "smartschool-en-1.35-maximized-todo",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "smartschool-en-1.35-maximized-planner",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "smartschool-en-1.35-maximized-grades",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "smartschool-en-1.35-maximized-lvs",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "smartschool-en-1.35-maximized-messages",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "smartschool-en-1.35-maximized-settings",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "composer-smartschool-en-1.35-maximized",
+      "width": 1055,
+      "height": 1055,
+      "logical_width": 844,
+      "logical_height": 844,
+      "dpr": 1.25,
+      "separate_window": true
+    },
+    {
+      "name": "smartschool-nl-1-minimum-todo",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "smartschool-nl-1-minimum-planner",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "smartschool-nl-1-minimum-grades",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "smartschool-nl-1-minimum-lvs",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "smartschool-nl-1-minimum-messages",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "smartschool-nl-1-minimum-settings",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "composer-smartschool-nl-1-minimum",
+      "width": 875,
+      "height": 725,
+      "logical_width": 700,
+      "logical_height": 580,
+      "dpr": 1.25,
+      "separate_window": true
+    },
+    {
+      "name": "smartschool-nl-1-maximized-todo",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "smartschool-nl-1-maximized-planner",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "smartschool-nl-1-maximized-grades",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "smartschool-nl-1-maximized-lvs",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "smartschool-nl-1-maximized-messages",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "smartschool-nl-1-maximized-settings",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "composer-smartschool-nl-1-maximized",
+      "width": 1055,
+      "height": 1055,
+      "logical_width": 844,
+      "logical_height": 844,
+      "dpr": 1.25,
+      "separate_window": true
+    },
+    {
+      "name": "smartschool-nl-1.35-minimum-todo",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "smartschool-nl-1.35-minimum-planner",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "smartschool-nl-1.35-minimum-grades",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "smartschool-nl-1.35-minimum-lvs",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "smartschool-nl-1.35-minimum-messages",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "smartschool-nl-1.35-minimum-settings",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "composer-smartschool-nl-1.35-minimum",
+      "width": 875,
+      "height": 725,
+      "logical_width": 700,
+      "logical_height": 580,
+      "dpr": 1.25,
+      "separate_window": true
+    },
+    {
+      "name": "smartschool-nl-1.35-maximized-todo",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "smartschool-nl-1.35-maximized-planner",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "smartschool-nl-1.35-maximized-grades",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "smartschool-nl-1.35-maximized-lvs",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "smartschool-nl-1.35-maximized-messages",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "smartschool-nl-1.35-maximized-settings",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "composer-smartschool-nl-1.35-maximized",
+      "width": 1055,
+      "height": 1055,
+      "logical_width": 844,
+      "logical_height": 844,
+      "dpr": 1.25,
+      "separate_window": true
+    },
+    {
+      "name": "glass-en-1-minimum-todo",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-en-1-minimum-planner",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-en-1-minimum-grades",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-en-1-minimum-lvs",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-en-1-minimum-messages",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-en-1-minimum-settings",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-composer-glass-en-1-minimum",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-en-1-maximized-todo",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-en-1-maximized-planner",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-en-1-maximized-grades",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-en-1-maximized-lvs",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-en-1-maximized-messages",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-en-1-maximized-settings",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-composer-glass-en-1-maximized",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-en-1.35-minimum-todo",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-en-1.35-minimum-planner",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-en-1.35-minimum-grades",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-en-1.35-minimum-lvs",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-en-1.35-minimum-messages",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-en-1.35-minimum-settings",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-composer-glass-en-1.35-minimum",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-en-1.35-maximized-todo",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-en-1.35-maximized-planner",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-en-1.35-maximized-grades",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-en-1.35-maximized-lvs",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-en-1.35-maximized-messages",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-en-1.35-maximized-settings",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-composer-glass-en-1.35-maximized",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-nl-1-minimum-todo",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-nl-1-minimum-planner",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-nl-1-minimum-grades",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-nl-1-minimum-lvs",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-nl-1-minimum-messages",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-nl-1-minimum-settings",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-composer-glass-nl-1-minimum",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-nl-1-maximized-todo",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-nl-1-maximized-planner",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-nl-1-maximized-grades",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-nl-1-maximized-lvs",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-nl-1-maximized-messages",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-nl-1-maximized-settings",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-composer-glass-nl-1-maximized",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-nl-1.35-minimum-todo",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-nl-1.35-minimum-planner",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-nl-1.35-minimum-grades",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-nl-1.35-minimum-lvs",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-nl-1.35-minimum-messages",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-nl-1.35-minimum-settings",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-composer-glass-nl-1.35-minimum",
+      "width": 950,
+      "height": 750,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-nl-1.35-maximized-todo",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-nl-1.35-maximized-planner",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-nl-1.35-maximized-grades",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-nl-1.35-maximized-lvs",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-nl-1.35-maximized-messages",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-nl-1.35-maximized-settings",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    },
+    {
+      "name": "glass-composer-glass-nl-1.35-maximized",
+      "width": 1860,
+      "height": 1080,
+      "logical_width": 1488,
+      "logical_height": 864,
+      "dpr": 1.25,
+      "separate_window": false
+    }
+  ],
+  "checks": [
+    {
+      "check": "smartschool-en-1-minimum todo no rail",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-minimum todo no duplicated global buttons",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-minimum todo global sync exists",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-minimum todo sync square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-minimum todo sync icon square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-minimum todo round sync background",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-minimum todo global actions spaced",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-minimum planner no rail",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-minimum planner no duplicated global buttons",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-minimum planner global sync exists",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-minimum planner sync square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-minimum planner sync icon square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-minimum planner round sync background",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-minimum planner global actions spaced",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-minimum grades no rail",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-minimum grades no duplicated global buttons",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-minimum grades global sync exists",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-minimum grades sync square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-minimum grades sync icon square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-minimum grades round sync background",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-minimum grades global actions spaced",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-minimum lvs no rail",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-minimum lvs no duplicated global buttons",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-minimum lvs global sync exists",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-minimum lvs sync square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-minimum lvs sync icon square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-minimum lvs round sync background",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-minimum lvs global actions spaced",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-minimum messages no rail",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-minimum messages no duplicated global buttons",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-minimum messages global sync exists",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-minimum messages sync square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-minimum messages sync icon square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-minimum messages round sync background",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-minimum messages global actions spaced",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-maximized todo no rail",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-maximized todo no duplicated global buttons",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-maximized todo global sync exists",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-maximized todo sync square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-maximized todo sync icon square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-maximized todo round sync background",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-maximized todo global actions spaced",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-maximized planner no rail",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-maximized planner no duplicated global buttons",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-maximized planner global sync exists",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-maximized planner sync square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-maximized planner sync icon square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-maximized planner round sync background",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-maximized planner global actions spaced",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-maximized grades no rail",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-maximized grades no duplicated global buttons",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-maximized grades global sync exists",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-maximized grades sync square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-maximized grades sync icon square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-maximized grades round sync background",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-maximized grades global actions spaced",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-maximized lvs no rail",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-maximized lvs no duplicated global buttons",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-maximized lvs global sync exists",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-maximized lvs sync square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-maximized lvs sync icon square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-maximized lvs round sync background",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-maximized lvs global actions spaced",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-maximized messages no rail",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-maximized messages no duplicated global buttons",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-maximized messages global sync exists",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-maximized messages sync square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-maximized messages sync icon square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-maximized messages round sync background",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1-maximized messages global actions spaced",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-minimum todo no rail",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-minimum todo no duplicated global buttons",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-minimum todo global sync exists",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-minimum todo sync square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-minimum todo sync icon square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-minimum todo round sync background",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-minimum todo global actions spaced",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-minimum planner no rail",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-minimum planner no duplicated global buttons",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-minimum planner global sync exists",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-minimum planner sync square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-minimum planner sync icon square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-minimum planner round sync background",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-minimum planner global actions spaced",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-minimum grades no rail",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-minimum grades no duplicated global buttons",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-minimum grades global sync exists",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-minimum grades sync square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-minimum grades sync icon square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-minimum grades round sync background",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-minimum grades global actions spaced",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-minimum lvs no rail",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-minimum lvs no duplicated global buttons",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-minimum lvs global sync exists",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-minimum lvs sync square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-minimum lvs sync icon square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-minimum lvs round sync background",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-minimum lvs global actions spaced",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-minimum messages no rail",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-minimum messages no duplicated global buttons",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-minimum messages global sync exists",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-minimum messages sync square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-minimum messages sync icon square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-minimum messages round sync background",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-minimum messages global actions spaced",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-maximized todo no rail",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-maximized todo no duplicated global buttons",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-maximized todo global sync exists",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-maximized todo sync square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-maximized todo sync icon square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-maximized todo round sync background",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-maximized todo global actions spaced",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-maximized planner no rail",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-maximized planner no duplicated global buttons",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-maximized planner global sync exists",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-maximized planner sync square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-maximized planner sync icon square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-maximized planner round sync background",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-maximized planner global actions spaced",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-maximized grades no rail",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-maximized grades no duplicated global buttons",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-maximized grades global sync exists",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-maximized grades sync square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-maximized grades sync icon square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-maximized grades round sync background",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-maximized grades global actions spaced",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-maximized lvs no rail",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-maximized lvs no duplicated global buttons",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-maximized lvs global sync exists",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-maximized lvs sync square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-maximized lvs sync icon square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-maximized lvs round sync background",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-maximized lvs global actions spaced",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-maximized messages no rail",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-maximized messages no duplicated global buttons",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-maximized messages global sync exists",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-maximized messages sync square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-maximized messages sync icon square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-maximized messages round sync background",
+      "passed": true
+    },
+    {
+      "check": "smartschool-en-1.35-maximized messages global actions spaced",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-minimum todo no rail",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-minimum todo no duplicated global buttons",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-minimum todo global sync exists",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-minimum todo sync square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-minimum todo sync icon square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-minimum todo round sync background",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-minimum todo global actions spaced",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-minimum planner no rail",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-minimum planner no duplicated global buttons",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-minimum planner global sync exists",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-minimum planner sync square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-minimum planner sync icon square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-minimum planner round sync background",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-minimum planner global actions spaced",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-minimum grades no rail",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-minimum grades no duplicated global buttons",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-minimum grades global sync exists",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-minimum grades sync square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-minimum grades sync icon square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-minimum grades round sync background",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-minimum grades global actions spaced",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-minimum lvs no rail",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-minimum lvs no duplicated global buttons",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-minimum lvs global sync exists",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-minimum lvs sync square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-minimum lvs sync icon square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-minimum lvs round sync background",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-minimum lvs global actions spaced",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-minimum messages no rail",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-minimum messages no duplicated global buttons",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-minimum messages global sync exists",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-minimum messages sync square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-minimum messages sync icon square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-minimum messages round sync background",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-minimum messages global actions spaced",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-maximized todo no rail",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-maximized todo no duplicated global buttons",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-maximized todo global sync exists",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-maximized todo sync square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-maximized todo sync icon square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-maximized todo round sync background",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-maximized todo global actions spaced",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-maximized planner no rail",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-maximized planner no duplicated global buttons",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-maximized planner global sync exists",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-maximized planner sync square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-maximized planner sync icon square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-maximized planner round sync background",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-maximized planner global actions spaced",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-maximized grades no rail",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-maximized grades no duplicated global buttons",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-maximized grades global sync exists",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-maximized grades sync square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-maximized grades sync icon square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-maximized grades round sync background",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-maximized grades global actions spaced",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-maximized lvs no rail",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-maximized lvs no duplicated global buttons",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-maximized lvs global sync exists",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-maximized lvs sync square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-maximized lvs sync icon square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-maximized lvs round sync background",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-maximized lvs global actions spaced",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-maximized messages no rail",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-maximized messages no duplicated global buttons",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-maximized messages global sync exists",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-maximized messages sync square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-maximized messages sync icon square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-maximized messages round sync background",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1-maximized messages global actions spaced",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-minimum todo no rail",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-minimum todo no duplicated global buttons",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-minimum todo global sync exists",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-minimum todo sync square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-minimum todo sync icon square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-minimum todo round sync background",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-minimum todo global actions spaced",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-minimum planner no rail",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-minimum planner no duplicated global buttons",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-minimum planner global sync exists",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-minimum planner sync square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-minimum planner sync icon square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-minimum planner round sync background",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-minimum planner global actions spaced",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-minimum grades no rail",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-minimum grades no duplicated global buttons",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-minimum grades global sync exists",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-minimum grades sync square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-minimum grades sync icon square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-minimum grades round sync background",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-minimum grades global actions spaced",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-minimum lvs no rail",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-minimum lvs no duplicated global buttons",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-minimum lvs global sync exists",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-minimum lvs sync square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-minimum lvs sync icon square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-minimum lvs round sync background",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-minimum lvs global actions spaced",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-minimum messages no rail",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-minimum messages no duplicated global buttons",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-minimum messages global sync exists",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-minimum messages sync square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-minimum messages sync icon square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-minimum messages round sync background",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-minimum messages global actions spaced",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-maximized todo no rail",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-maximized todo no duplicated global buttons",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-maximized todo global sync exists",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-maximized todo sync square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-maximized todo sync icon square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-maximized todo round sync background",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-maximized todo global actions spaced",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-maximized planner no rail",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-maximized planner no duplicated global buttons",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-maximized planner global sync exists",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-maximized planner sync square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-maximized planner sync icon square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-maximized planner round sync background",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-maximized planner global actions spaced",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-maximized grades no rail",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-maximized grades no duplicated global buttons",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-maximized grades global sync exists",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-maximized grades sync square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-maximized grades sync icon square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-maximized grades round sync background",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-maximized grades global actions spaced",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-maximized lvs no rail",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-maximized lvs no duplicated global buttons",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-maximized lvs global sync exists",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-maximized lvs sync square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-maximized lvs sync icon square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-maximized lvs round sync background",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-maximized lvs global actions spaced",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-maximized messages no rail",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-maximized messages no duplicated global buttons",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-maximized messages global sync exists",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-maximized messages sync square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-maximized messages sync icon square geometry",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-maximized messages round sync background",
+      "passed": true
+    },
+    {
+      "check": "smartschool-nl-1.35-maximized messages global actions spaced",
+      "passed": true
+    },
+    {
+      "check": "glass-en-1-minimum todo no rail",
+      "passed": true
+    },
+    {
+      "check": "glass-en-1-minimum planner no rail",
+      "passed": true
+    },
+    {
+      "check": "glass-en-1-minimum grades no rail",
+      "passed": true
+    },
+    {
+      "check": "glass-en-1-minimum lvs no rail",
+      "passed": true
+    },
+    {
+      "check": "glass-en-1-minimum messages no rail",
+      "passed": true
+    },
+    {
+      "check": "glass-en-1-maximized todo no rail",
+      "passed": true
+    },
+    {
+      "check": "glass-en-1-maximized planner no rail",
+      "passed": true
+    },
+    {
+      "check": "glass-en-1-maximized grades no rail",
+      "passed": true
+    },
+    {
+      "check": "glass-en-1-maximized lvs no rail",
+      "passed": true
+    },
+    {
+      "check": "glass-en-1-maximized messages no rail",
+      "passed": true
+    },
+    {
+      "check": "glass-en-1.35-minimum todo no rail",
+      "passed": true
+    },
+    {
+      "check": "glass-en-1.35-minimum planner no rail",
+      "passed": true
+    },
+    {
+      "check": "glass-en-1.35-minimum grades no rail",
+      "passed": true
+    },
+    {
+      "check": "glass-en-1.35-minimum lvs no rail",
+      "passed": true
+    },
+    {
+      "check": "glass-en-1.35-minimum messages no rail",
+      "passed": true
+    },
+    {
+      "check": "glass-en-1.35-maximized todo no rail",
+      "passed": true
+    },
+    {
+      "check": "glass-en-1.35-maximized planner no rail",
+      "passed": true
+    },
+    {
+      "check": "glass-en-1.35-maximized grades no rail",
+      "passed": true
+    },
+    {
+      "check": "glass-en-1.35-maximized lvs no rail",
+      "passed": true
+    },
+    {
+      "check": "glass-en-1.35-maximized messages no rail",
+      "passed": true
+    },
+    {
+      "check": "glass-nl-1-minimum todo no rail",
+      "passed": true
+    },
+    {
+      "check": "glass-nl-1-minimum planner no rail",
+      "passed": true
+    },
+    {
+      "check": "glass-nl-1-minimum grades no rail",
+      "passed": true
+    },
+    {
+      "check": "glass-nl-1-minimum lvs no rail",
+      "passed": true
+    },
+    {
+      "check": "glass-nl-1-minimum messages no rail",
+      "passed": true
+    },
+    {
+      "check": "glass-nl-1-maximized todo no rail",
+      "passed": true
+    },
+    {
+      "check": "glass-nl-1-maximized planner no rail",
+      "passed": true
+    },
+    {
+      "check": "glass-nl-1-maximized grades no rail",
+      "passed": true
+    },
+    {
+      "check": "glass-nl-1-maximized lvs no rail",
+      "passed": true
+    },
+    {
+      "check": "glass-nl-1-maximized messages no rail",
+      "passed": true
+    },
+    {
+      "check": "glass-nl-1.35-minimum todo no rail",
+      "passed": true
+    },
+    {
+      "check": "glass-nl-1.35-minimum planner no rail",
+      "passed": true
+    },
+    {
+      "check": "glass-nl-1.35-minimum grades no rail",
+      "passed": true
+    },
+    {
+      "check": "glass-nl-1.35-minimum lvs no rail",
+      "passed": true
+    },
+    {
+      "check": "glass-nl-1.35-minimum messages no rail",
+      "passed": true
+    },
+    {
+      "check": "glass-nl-1.35-maximized todo no rail",
+      "passed": true
+    },
+    {
+      "check": "glass-nl-1.35-maximized planner no rail",
+      "passed": true
+    },
+    {
+      "check": "glass-nl-1.35-maximized grades no rail",
+      "passed": true
+    },
+    {
+      "check": "glass-nl-1.35-maximized lvs no rail",
+      "passed": true
+    },
+    {
+      "check": "glass-nl-1.35-maximized messages no rail",
+      "passed": true
+    }
+  ],
+  "qml_warnings": []
+}

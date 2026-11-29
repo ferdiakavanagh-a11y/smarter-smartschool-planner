@@ -1,0 +1,58 @@
+[
+  {
+    "name": "performance-light.png",
+    "active_name": "performance-light-active.png",
+    "logical": [
+      681,
+      496
+    ],
+    "image": [
+      681,
+      496
+    ],
+    "masked_fields": 3,
+    "saves": 0
+  },
+  {
+    "name": "performance-dark.png",
+    "active_name": "performance-dark-active.png",
+    "logical": [
+      681,
+      496
+    ],
+    "image": [
+      681,
+      496
+    ],
+    "masked_fields": 3,
+    "saves": 0
+  },
+  {
+    "name": "fancy-light.png",
+    "active_name": "fancy-light-active.png",
+    "logical": [
+      681,
+      496
+    ],
+    "image": [
+      681,
+      496
+    ],
+    "masked_fields": 3,
+    "saves": 0
+  },
+  {
+    "name": "fancy-dark.png",
+    "active_name": "fancy-dark-active.png",
+    "logical": [
+      681,
+      496
+    ],
+    "image": [
+      681,
+      496
+    ],
+    "masked_fields": 3,
+    "saves": 0
+  }
+]

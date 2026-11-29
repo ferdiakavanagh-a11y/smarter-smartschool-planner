@@ -73,6 +73,9 @@ ApplicationWindow {
     property bool focusOnTop:false
     property bool searchOpen:false
     property string searchText:''
+    property string sectionQuery:''
+    onSearchTextChanged: sectionSearchDelay.restart()
+    Timer {id:sectionSearchDelay;interval:140;onTriggered:app.sectionQuery=app.searchText}
     property bool headerCollapsed:false
     property bool sceneReady:false
     property bool busy:false

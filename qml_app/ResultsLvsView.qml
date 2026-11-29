@@ -15,7 +15,7 @@ Item {
     property var selected:({})
     property bool grades:app.section===4
     property string query:''
-    onVisibleChanged:if(visible)query=app.searchText
+    onVisibleChanged:if(visible)query=app.sectionQuery
     readonly property bool resultMotion:grades&&!reports&&!Theme.fancy&&Theme.motion&&visible
     readonly property var service:app.production?backend.features:null
     function demoGroups(){
@@ -57,7 +57,7 @@ Item {
     }
     onResultMotionChanged:if(!resultMotion&&detailBody){detailFade.stop();detailBody.opacity=1}
     function choosePeriod(name,checked){let chosen=periodSelection.slice();if(checked&&chosen.indexOf(name)<0)chosen.push(name);if(!checked)chosen=chosen.filter(p=>p!==name);if(service&&service.selectedPeriod)service.selectPeriod('');periodSelection=chosen;selected=({})}
-    Connections {target:app;function onSearchTextChanged(){if(view.visible)view.query=app.searchText}}
+    Connections {target:app;function onSectionQueryChanged(){if(view.visible)view.query=app.sectionQuery}}
     Connections {target:app.production?backend:null;function onGroupsChanged(section){if(section<0)view.selected=({});if(section<0||section===(view.grades?4:5))view.revision++}}
     Rectangle {anchors.fill:parent;color:Theme.elevated}
     RowLayout {anchors.fill:parent;spacing:0

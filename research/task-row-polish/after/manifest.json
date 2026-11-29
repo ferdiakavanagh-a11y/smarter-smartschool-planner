@@ -1,0 +1,128 @@
+{
+  "safety": "Dense synthetic fixture; jobs denied; external launches mocked",
+  "fixture_counts": {
+    "tasks": 25,
+    "lessons": 27,
+    "messages": 16,
+    "results": 12,
+    "notes": 6,
+    "absences": 12
+  },
+  "captures": [
+    {
+      "name": "tasks-desktop",
+      "width": 1920,
+      "height": 1080,
+      "logical_width": 1920,
+      "logical_height": 1080,
+      "dpr": 1.0,
+      "separate_window": false
+    },
+    {
+      "name": "missed-desktop",
+      "width": 1920,
+      "height": 1080,
+      "logical_width": 1920,
+      "logical_height": 1080,
+      "dpr": 1.0,
+      "separate_window": false
+    },
+    {
+      "name": "completed-desktop",
+      "width": 1920,
+      "height": 1080,
+      "logical_width": 1920,
+      "logical_height": 1080,
+      "dpr": 1.0,
+      "separate_window": false
+    },
+    {
+      "name": "tasks-compact135",
+      "width": 760,
+      "height": 600,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.0,
+      "separate_window": false
+    },
+    {
+      "name": "tasks-compact135-rows",
+      "width": 760,
+      "height": 600,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.0,
+      "separate_window": false
+    },
+    {
+      "name": "missed-compact135",
+      "width": 760,
+      "height": 600,
+      "logical_width": 760,
+      "logical_height": 600,
+      "dpr": 1.0,
+      "separate_window": false
+    }
+  ],
+  "row_heights": [
+    {
+      "id": "review-task-0",
+      "height": 107.0,
+      "note": true
+    },
+    {
+      "id": "review-task-1",
+      "height": 89.0,
+      "note": false
+    },
+    {
+      "id": "review-task-2",
+      "height": 89.0,
+      "note": false
+    },
+    {
+      "id": "review-task-3",
+      "height": 89.0,
+      "note": false
+    },
+    {
+      "id": "review-task-4",
+      "height": 89.0,
+      "note": false
+    },
+    {
+      "id": "review-task-5",
+      "height": 89.0,
+      "note": false
+    },
+    {
+      "id": "review-task-6",
+      "height": 89.0,
+      "note": false
+    }
+  ],
+  "compact_controls": [
+    {
+      "control": "done-review-task-0",
+      "x": 26.200000762939453,
+      "y": 353.6000061035156,
+      "width": 36.0,
+      "height": 36.0
+    },
+    {
+      "control": "focus-review-task-0",
+      "x": 704.2000007629395,
+      "y": 402.6000061035156,
+      "width": 30.0,
+      "height": 30.0
+    },
+    {
+      "control": "pin",
+      "x": 664.2000007629395,
+      "y": 402.6000061035156,
+      "width": 30.0,
+      "height": 30.0
+    }
+  ],
+  "qml_warnings": []
+}

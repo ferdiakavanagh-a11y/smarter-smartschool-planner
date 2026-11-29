@@ -1,0 +1,11 @@
+Initializing WebEngine
+Application initialized
+Main loaded
+2026-11-13 12:27:53.955 | ERROR    | logprise:_handle_uncaught_sys_exception:275 - Uncaught exception: StopIteration: 
+Traceback (most recent call last):
+
+> File "C:\Users\ferdi\OneDrive\Documents\ChatGPT\smarter smartschool planner\research\menu-language\review.py", line 58, in <module>
+    replacement=next(i for i in items() if i.isVisible() and i.property('symbol')=='file' and 'replacement' in str(i.property('text')).lower())
+                                -> <function items at 0x0000021C44213600>
+
+StopIteration

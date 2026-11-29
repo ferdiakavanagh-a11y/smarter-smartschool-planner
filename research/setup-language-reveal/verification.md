@@ -1,0 +1,11 @@
+# Native account setup: A02 and A04
+
+Implemented only in the existing connection window; no new login page or authentication flow. The saved English/Dutch language applies to its title, field labels, hints, validation messages, load/save/repair dialogs, duplicate-window notice, and reveal-button action labels. Dutch uses plain personal wording. The public normalize_security validation result remains English and is translated only when displayed.
+
+Password, the optional security answer/birthday, and Gemini API key each have an independent eye button. All start masked on every window open. Clicking, Return, and Space toggle the chosen field while preserving its value and keyboard focus; Return on an eye button does not bubble into Save. Leaving/minimizing the window remasks secrets. Revealed states are never stored or logged. Original light/dark PNGs live in assets/setup, which the existing assets bundle includes. Production setup remains Tk-only; Qt was used only to create the static artwork and capture tests.
+
+The existing two-column form and secure credential write path are retained. Text and entry fonts follow the saved size. At 135%, native screenshots were captured and inspected for both appearances, both languages and light/dark (eight images): English 842×656 and Dutch 916×656 on this desktop, with no clipped labels or controls. Existing long Dutch labels and multi-line hints fit. Each case verifies three masked secrets on open, independent toggles, Return/Space behavior, focus/value preservation, and remasking on focus loss. Missing fields, invalid birthday, repair cancellation and safe-save failures are mocked and checked in both languages; separate load-failure windows also verify translated warnings. All credential writes are mocked/denied, with no secret exception text included in dialogs.
+
+Unit coverage includes setup wording coverage, validator compatibility and translated duplicate-window notice, plus existing storage/process-lock regressions. Tests: tests/test_setup_localization.py and tests/setup_localization_reveal.py. Native matrix metadata: manifest.json.
+
+Skipped real login and Credential Manager writes, executable rebuilding and full assistive-technology certification. Screen-fit evidence covers this desktop at saved 135% text; smaller physical displays were not simulated.
